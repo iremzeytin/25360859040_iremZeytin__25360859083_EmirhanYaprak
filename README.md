@@ -1,2 +1,2 @@
-# 25360859040_-remZeytin__25360859083_EmirhanYaprak
+# 25360859040_iremZeytin__25360859083_EmirhanYaprak
 Algoritma ve Programlama Proje Ödevi
